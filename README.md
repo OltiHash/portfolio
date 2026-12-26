@@ -15,7 +15,8 @@ npm run dev
 
 1. Save a screenshot as `public/work/<id>.webp` (1372 x 857).
 2. Add an entry with the same `id` to `projects` in `lib/content.ts`.
-3. To show it in the hero as well, give `.tile-<id>` a position in `app/globals.css`.
+3. If the site refuses to load inside the viewer, add `noEmbed: true` to it.
+4. To show it in the hero as well, give `.tile-<id>` a position in `app/globals.css`.
 
 All text, phone numbers and links are in `lib/content.ts`.
 

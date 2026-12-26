@@ -8,10 +8,11 @@ const SIZE = { computer: { w: 1372, h: 857 }, phone: { w: 390, h: 780 } };
 
 export default function Stage({ lang, current, onPick }: { lang: Lang; current: string; onPick: (id: string) => void }) {
   const t = ui[lang];
-  const [device, setDevice] = useState<Device>('computer');
+  const [wanted, setDevice] = useState<Device>('computer');
   const [live, setLive] = useState<string | null>(null);
   const p = projects.find((x) => x.id === current) ?? projects[0];
-  const isLive = live === p.id;
+  const device = p.noEmbed ? 'computer' : wanted;
+  const isLive = live === p.id && !p.noEmbed;
 
   return (
     <section id="work" className="work" style={{ '--tint': p.color } as React.CSSProperties}>
@@ -35,7 +36,7 @@ export default function Stage({ lang, current, onPick }: { lang: Lang; current: 
 
         <div className="viewer">
           <div className="viewer-tools">
-            <div className="switch" role="group">
+            <div className="switch" role="group" hidden={p.noEmbed}>
               {(['computer', 'phone'] as const).map((d) => (
                 <button
                   key={d}
@@ -118,7 +119,12 @@ function Browser({ project, device, live, onLive, lang }: { project: Project; de
               style={{ width: w, height: h, transform: `scale(${width / w})` }}
             />
           )}
-          {!live && (
+          {project.noEmbed && (
+            <a className="try" href={project.url} target="_blank" rel="noopener noreferrer">
+              <span className="btn btn-hot">{t.open}</span>
+            </a>
+          )}
+          {!live && !project.noEmbed && (
             <button type="button" className="try" onClick={onLive}>
               <span className="btn btn-hot">{t.tryIt}</span>
             </button>

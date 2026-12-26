@@ -6,6 +6,7 @@ export interface Project {
   id: string;
   name: string;
   url: string;
+  noEmbed?: true; // the site refuses to load inside other pages, so open it in a new tab
   color: string; // background behind the browser when this site is selected
   kind: Text;
   about: Text;
@@ -49,21 +50,6 @@ export const projects: Project[] = [
     },
   },
   {
-    id: 'phones',
-    name: 'Star Mobishop',
-    url: 'https://star-mobishop.vercel.app',
-    color: '#b9c8ff',
-    kind: { en: 'Online shop', sq: 'Dyqan online' },
-    about: {
-      en: 'A phone and laptop shop in Albanian, with prices in euro, sale tags and a light or dark look.',
-      sq: 'Një dyqan telefonash dhe laptopësh në shqip, me çmime në euro, zbritje dhe pamje të çelët ose të errët.',
-    },
-    has: {
-      en: ['Categories, search and offers', 'Customer accounts and order history', 'Admin area for stock and banners'],
-      sq: ['Kategori, kërkim dhe oferta', 'Llogari për klientët dhe historiku i porosive', 'Panel për stokun dhe banerët'],
-    },
-  },
-  {
     id: 'pharmacy',
     name: 'Jona Pharm',
     url: 'https://jona-pharm.vercel.app',
@@ -91,6 +77,22 @@ export const projects: Project[] = [
     has: {
       en: ['Accounts and saved projects', 'Editor with live preview', 'Version history'],
       sq: ['Llogari dhe projekte të ruajtura', 'Editor me pamje të drejtpërdrejtë', 'Historiku i versioneve'],
+    },
+  },
+  {
+    id: 'phones',
+    name: 'Star Mobishop',
+    url: 'https://star-mobishop.vercel.app',
+    noEmbed: true,
+    color: '#b9c8ff',
+    kind: { en: 'Online shop', sq: 'Dyqan online' },
+    about: {
+      en: 'A phone and laptop shop in Albanian, with prices in euro, sale tags and a light or dark look.',
+      sq: 'Një dyqan telefonash dhe laptopësh në shqip, me çmime në euro, zbritje dhe pamje të çelët ose të errët.',
+    },
+    has: {
+      en: ['Categories, search and offers', 'Customer accounts and order history', 'Admin area for stock and banners'],
+      sq: ['Kategori, kërkim dhe oferta', 'Llogari për klientët dhe historiku i porosive', 'Panel për stokun dhe banerët'],
     },
   },
 ];
