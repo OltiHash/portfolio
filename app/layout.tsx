@@ -6,7 +6,7 @@ import './globals.css';
 const description = 'Olti Hashani and Yll Ahmeti make websites and online shops in Prishtina. Try the ones we have made.';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://oltihashani.vercel.app'),
+  metadataBase: new URL('https://oywebtech.vercel.app'),
   title: 'OY Web Tech: websites by Olti and Yll',
   description,
   openGraph: { title: 'OY Web Tech', description, type: 'website', siteName: 'OY Web Tech' },

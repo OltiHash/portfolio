@@ -1,5 +1,7 @@
 # OY Web Tech
 
+Live at https://oywebtech.vercel.app
+
 The website of OY Web Tech: Olti Hashani and Yll Ahmeti, Prishtina.
 
 Visitors can drag the sites in the hero, use each one live inside the page (computer or phone size) and write to Olti or Yll on WhatsApp. English and Albanian; add `?lang=sq` to a link to open it in Albanian.
