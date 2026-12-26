@@ -77,10 +77,6 @@ export default function Site() {
         </section>
 
         <section id="people" className="people">
-          <div className="people-head">
-            <h2>{t.peopleTitle}</h2>
-            <p>{t.peopleText}</p>
-          </div>
           {([
             ['olti', Ring],
             ['yll', Star],
@@ -89,7 +85,7 @@ export default function Site() {
             return (
               <div key={key} className={`person person-${key}`}>
                 <Shape className="person-shape" />
-                <h3>{p.name}</h3>
+                <h2>{p.name}</h2>
                 <a className="person-phone" href={`tel:+${digits(p.phone)}`}>
                   <span className="sr">{t.call} </span>
                   {p.phone}

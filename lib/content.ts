@@ -23,7 +23,7 @@ export const projects: Project[] = [
     id: 'school',
     name: 'Gjimnazi Matematikor',
     url: 'https://gjimnazimatematikor.com',
-    color: '#c9d6f2',
+    color: '#dfe6fb',
     kind: { en: 'School website', sq: 'Uebfaqe shkolle' },
     about: {
       en: 'The website of the specialised maths high school in Prishtina. Staff sign in and post the news themselves.',
@@ -38,7 +38,7 @@ export const projects: Project[] = [
     id: 'bikes',
     name: 'OEYA Bikes',
     url: 'https://bike-ecommerce-psi.vercel.app',
-    color: '#f6d9a8',
+    color: '#fbeecb',
     kind: { en: 'Online shop', sq: 'Dyqan online' },
     about: {
       en: 'A bicycle shop you can walk through from first look to checkout. Five questions help people find the right bike.',
@@ -53,7 +53,7 @@ export const projects: Project[] = [
     id: 'pharmacy',
     name: 'Jona Pharm',
     url: 'https://jona-pharm.vercel.app',
-    color: '#bfe0cf',
+    color: '#dcefe6',
     kind: { en: 'Business website', sq: 'Uebfaqe biznesi' },
     about: {
       en: 'A calm one page site for a pharmacy: what they do, when they are open and how to reach them.',
@@ -68,7 +68,7 @@ export const projects: Project[] = [
     id: 'buildai',
     name: 'BuildAI',
     url: 'https://aibuilder-phi.vercel.app',
-    color: '#d8c6fb',
+    color: '#e8e2fa',
     kind: { en: 'Web app', sq: 'Aplikacion ueb' },
     about: {
       en: 'Our own project. You describe a website in a sentence and the app writes a first version you can edit.',
@@ -84,7 +84,7 @@ export const projects: Project[] = [
     name: 'Star Mobishop',
     url: 'https://star-mobishop.vercel.app',
     noEmbed: true,
-    color: '#b9c8ff',
+    color: '#dbe9f7',
     kind: { en: 'Online shop', sq: 'Dyqan online' },
     about: {
       en: 'A phone and laptop shop in Albanian, with prices in euro, sale tags and a light or dark look.',
@@ -121,8 +121,6 @@ export const ui = {
     open: 'Open full site',
     needTitle: 'What do you need?',
     example: 'See how we did it for',
-    peopleTitle: 'O is Olti. Y is Yll.',
-    peopleText: 'In Albanian, yll means star, so our logo is a circle and a star. You talk directly to the two people who build your site.',
     call: 'Call',
     whatsapp: 'Write on WhatsApp',
     message: 'Hi! I saw your websites and I would like one for ',
@@ -144,8 +142,6 @@ export const ui = {
     open: 'Hape të plotë',
     needTitle: 'Çfarë të duhet?',
     example: 'Shiko si e bëmë për',
-    peopleTitle: 'O është Olti. Y është Ylli.',
-    peopleText: 'Logoja jonë është një rreth dhe një yll. Flet drejtpërdrejt me dy personat që e ndërtojnë uebfaqen tënde.',
     call: 'Telefono',
     whatsapp: 'Shkruaj në WhatsApp',
     message: 'Përshëndetje! I pashë uebfaqet tuaja dhe dua një për ',
